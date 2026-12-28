@@ -12,17 +12,29 @@ The main objective of this repository is to demonstrate my knowledge of software
 
 
 Quality-Assurance-Testing/
+
 │
+
 ├── Manual Testing/
+
 │   ├── Bug Report (OpenCart).xlsx
+
 │   ├── FRS (OpenCart).pdf
+
 │   ├── OpenCart-Test Scenarios.xlsx
+
 │   ├── RTM (OpenCart).xlsx
+
 │   ├── Test Cases (OpenCart).xlsx
+
 │   ├── Test Execution (OpenCart).xlsx
+
 │   ├── Test Plan (OpenCart).pdf
+
 │   └── README.md
+
 │
+
 ├── Automation Testing/
 
 │   │
@@ -36,10 +48,6 @@ Quality-Assurance-Testing/
 │   │
 
 │   ├── Swag-labs-complete-test-using-pytest/
-
-│
-
-│
 
 └── README.md
 
